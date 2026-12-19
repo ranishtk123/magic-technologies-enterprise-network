@@ -1,2 +1,84 @@
-# Magic-technologies-enterprise-network
-Enterprise network design and implementation using Cisco Packet Tracer.
+# MAGIC Technologies – Enterprise Network Design
+
+## Project Overview
+
+This project demonstrates the design and implementation of a secure, scalable enterprise network using Cisco Packet Tracer.
+
+The network connects the company's headquarters with two branch offices and provides inter-VLAN communication, dynamic routing, network redundancy, centralized DHCP services, internet connectivity, and multiple network security features.
+
+The project was developed as a practical networking lab to demonstrate enterprise networking concepts and hands-on Cisco configuration skills.
+
+## Network Architecture
+
+- Headquarters with redundant multilayer switches.
+- Four departmental VLANs.
+- Four access switches.
+- Two branch office networks.
+- Centralized DHCP server.
+- ISP connectivity and simulated internet access.
+
+## Technologies and Features
+
+### Switching
+- VLAN configuration
+- Inter-VLAN routing
+- IEEE 802.1Q trunking
+- EtherChannel using LACP
+- Rapid-PVST spanning tree
+
+### Routing and Redundancy
+- OSPF dynamic routing
+- Static routing
+- HSRP gateway redundancy
+- Default route configuration
+
+### Network Services
+- DHCP server and DHCP relay
+- NAT/PAT for internet connectivity
+
+### Network Security
+- Extended Access Control Lists (ACLs)
+- DHCP Snooping
+- Dynamic ARP Inspection (DAI)
+- Switch Port Security
+
+## VLAN and IP Addressing
+
+| VLAN | Department | Network | Gateway |
+|---|---|---|---|
+| 10 | HR and Admin | 192.168.10.0/24 | 192.168.10.1 |
+| 20 | Finance | 192.168.20.0/24 | 192.168.20.1 |
+| 30 | IT and Server | 192.168.30.0/24 | 192.168.30.1 |
+| 40 | Sales | 192.168.40.0/24 | 192.168.40.1 |
+
+## Branch Networks
+
+- Branch 1: 192.168.50.0/24
+- Branch 2: 192.168.60.0/24
+
+## Verification and Testing
+
+The following connectivity and configuration tests were performed:
+
+- Inter-VLAN connectivity.
+- HQ-to-branch communication.
+- Branch-to-branch communication.
+- HSRP redundancy verification.
+- EtherChannel verification.
+- DHCP address allocation.
+- NAT/PAT internet connectivity.
+- ACL traffic filtering.
+- DHCP Snooping and DAI verification.
+- Port Security verification.
+
+## Tools Used
+
+- Cisco Packet Tracer
+- Cisco IOS CLI
+- GitHub
+
+## Project Objective
+
+To gain practical experience in designing, configuring, securing, and troubleshooting an enterprise network using Cisco networking technologies.
+
+**Project Status:** Implementation and major verification completed. Documentation and portfolio preparation in progress.
