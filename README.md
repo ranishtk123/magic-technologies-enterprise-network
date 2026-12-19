@@ -39,6 +39,26 @@ The project was developed as a practical networking lab to demonstrate enterpris
 ### Network Services
 - DHCP server and DHCP relay
 - NAT/PAT for internet connectivity
+- 
+## Network Verification and Testing
+
+The following tests were performed successfully in Cisco Packet Tracer:
+
+| Test | Result |
+|---|---|
+| Inter-VLAN connectivity | Passed |
+| HQ to Branch 1 connectivity | Passed |
+| HQ to Branch 2 connectivity | Passed |
+| OSPF neighbor adjacency | FULL |
+| HSRP gateway redundancy | Verified |
+| EtherChannel using LACP | Verified |
+| DHCP address allocation | Passed |
+| NAT/PAT internet connectivity | Passed |
+| Extended ACL traffic filtering | Verified |
+| DHCP Snooping | Verified |
+| Dynamic ARP Inspection | Verified |
+| Switch Port Security | Verified |
+
 
 ### Network Security
 - Extended Access Control Lists (ACLs)
