@@ -18,7 +18,7 @@ The project was developed as a practical networking lab to demonstrate enterpris
 - ISP connectivity and simulated internet access.
 - ## Network Topology
 
-![Enterprise Network Topology](enterprise-network-topology.png)
+![Enterprise Network Topology](enterprise-topology.png)
 
 
 ## Technologies and Features
