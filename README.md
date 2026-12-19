@@ -123,3 +123,11 @@ To gain practical experience in designing, configuring, securing, and troublesho
 - Switch Port Security
 - Network troubleshooting and verification
 
+
+## Conclusion
+
+This project provided hands-on experience in designing, implementing, securing, and troubleshooting an enterprise network using Cisco Packet Tracer.
+
+It strengthened my practical understanding of enterprise switching, routing, network redundancy, network services, and security technologies.
+
+I will continue expanding this project as I develop my skills in enterprise networking.
