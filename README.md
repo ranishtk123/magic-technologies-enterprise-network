@@ -106,3 +106,20 @@ The following connectivity and configuration tests were performed:
 To gain practical experience in designing, configuring, securing, and troubleshooting an enterprise network using Cisco networking technologies.
 
 **Project Status:** Implementation and major verification completed. Documentation and portfolio preparation in progress.
+
+
+## Skills Demonstrated
+
+- Cisco IOS command-line configuration
+- Enterprise network design
+- VLAN and subnetting
+- Inter-VLAN routing
+- OSPF dynamic routing
+- HSRP gateway redundancy
+- EtherChannel and STP
+- DHCP and NAT/PAT
+- Network access control using ACLs
+- DHCP Snooping and Dynamic ARP Inspection
+- Switch Port Security
+- Network troubleshooting and verification
+
