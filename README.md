@@ -1,4 +1,4 @@
-# MAGIC Technologies – Enterprise Network Design
+# Magic Technologies – Enterprise Network Design
 
 ## Project Overview
 
