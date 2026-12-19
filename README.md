@@ -16,6 +16,10 @@ The project was developed as a practical networking lab to demonstrate enterpris
 - Two branch office networks.
 - Centralized DHCP server.
 - ISP connectivity and simulated internet access.
+- ## Network Topology
+
+![Enterprise Network Topology](enterprise-network-topology.png)
+
 
 ## Technologies and Features
 
